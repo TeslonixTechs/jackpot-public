@@ -6,6 +6,7 @@ const configureMiddleware = require("./middleware");
 const configureRoutes = require("./routes");
 const socketio = require("socket.io");
 const gameSocket = require("./socket/index");
+require("./config/loadEnv")();
 
 // Connect and get reference to mongodb instance
 // let db;
